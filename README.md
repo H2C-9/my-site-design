@@ -19,7 +19,7 @@ Claude Code에서 웹사이트를 새로 만들거나 기존 사이트의 디자
 ## 설치
 
 ```bash
-npx skills add <이 저장소> --skill my-site-design -g -a claude-code
+npx skills add H2C-9/my-site-design --skill my-site-design -g -a claude-code
 ```
 
 또는 `my-site-design` 폴더를 `~/.claude/skills/`에 복사하세요.
